@@ -1,0 +1,16 @@
+{
+  "name": "chai",
+  "version": "1.0.0",
+  "description": "this is the production level full stack level course",
+  "main": "index.js",
+"scripts": {
+  "start": "node index.js"
+}
+,
+  "author": "abhishek lodhi",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.1.0"
+  }
+}
